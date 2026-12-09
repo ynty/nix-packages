@@ -24,8 +24,8 @@ jobs:
 
       matrix:
         package:
-          - herdr
           - pi-agent
+          - oh-my-pi
 
         platform:
           - name: x86_64-linux
