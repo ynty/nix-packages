@@ -36,7 +36,7 @@ jobs:
             nixpkgs: nixos-26.11
           - name: aarch64-darwin
             runner: macos-latest
-            nixpkgs: nixpkgs-26.11-darwin
+            nixpkgs: nixpkgs-26.11
         # include:
         # exclude:
 
