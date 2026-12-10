@@ -30,13 +30,13 @@ jobs:
         platform:
           - name: x86_64-linux
             runner: ubuntu-24.04
-            nixpkgs: nixos-26.05
+            nixpkgs: nixos-26.11
           - name: aarch64-linux
             runner: ubuntu-24.04-arm
-            nixpkgs: nixos-26.05
+            nixpkgs: nixos-26.11
           - name: aarch64-darwin
             runner: macos-latest
-            nixpkgs: nixpkgs-26.05-darwin
+            nixpkgs: nixpkgs-26.11-darwin
         # include:
         # exclude:
 
