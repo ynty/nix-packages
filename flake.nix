@@ -7,7 +7,7 @@
     };
 
     omp = {
-      url = "github:can1357/oh-my-pi/v19.4.11";
+      url = "github:can1357/oh-my-pi/v19.5.0";
       inputs = {
         nixpkgs.follows = "nixpkgs";
       };
