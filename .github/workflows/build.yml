@@ -27,7 +27,7 @@ jobs:
           - oh-my-pi
 
         platform:
-          - &x86_64-darwin
+          - &x86_64-linux
             name: x86_64-linux
             runner: ubuntu-24.04
             nixpkgs: nixos-26.11
