@@ -2,9 +2,7 @@
   description = "Nix software packages that I used in my systems.";
 
   inputs = {
-    nixpkgs = {
-      url = "github:NixOS/nixpkgs/nixos-unstable";
-    };
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     omp = {
       url = "github:can1357/oh-my-pi/v19.6.1";
