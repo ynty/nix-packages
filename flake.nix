@@ -12,10 +12,14 @@
         # nixpkgs.follows = "nixpkgs";
       };
     };
+
+    pi = {
+      url = "github:earendil-works/pi/stable";
+    };
   };
 
   outputs =
-    inputs@{ nixpkgs, omp, ... }:
+    inputs@{ nixpkgs, omp, pi, ... }:
     let
       systems = [
         "x86_64-linux"
@@ -27,6 +31,7 @@
     {
       packages = forAllSystems (system: {
         oh-my-pi = import ./packages/oh-my-pi.nix { inherit inputs system; };
+        pi-harness = import ./packages/pi-harness.nix { inherit inputs system; };
       });
     };
 }
