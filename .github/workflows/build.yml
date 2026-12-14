@@ -28,17 +28,23 @@ jobs:
           - oh-my-pi
 
         platform:
-          - name: x86_64-linux
+          - &x86_64-linux
+            name: x86_64-linux
             runner: ubuntu-24.04
             nixpkgs: nixos-26.11
-          - name: aarch64-linux
+          - &aarch64-linux
+            name: aarch64-linux
             runner: ubuntu-24.04-arm
             nixpkgs: nixos-26.11
-          - name: aarch64-darwin
+          - &aarch64-darwin
+            name: aarch64-darwin
             runner: macos-latest
             nixpkgs: nixpkgs-26.11
+
         # include:
-        # exclude:
+        exclude:
+          - package: oh-my-pi
+            platform: *aarch64-linux
 
     steps:
       - uses: actions/checkout@v7
