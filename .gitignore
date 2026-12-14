@@ -1,5 +1,5 @@
 # -*- mode: gitignore; -*-
-# https://github.com/github/gitignore
+# Based on: https://github.com/github/gitignore
 
 ### Nix ###
 # Ignore build outputs from performing a nix-build or `nix build` command
