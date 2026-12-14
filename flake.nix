@@ -19,19 +19,21 @@
   };
 
   outputs =
-    inputs@{ nixpkgs, omp, pi, ... }:
+    inputs:
     let
       systems = [
         "x86_64-linux"
         "aarch64-linux"
         "aarch64-darwin"
       ];
-      forAllSystems = nixpkgs.lib.genAttrs systems;
+      forAllSystems = inputs.nixpkgs.lib.genAttrs systems;
     in
     {
-      packages = forAllSystems (system: {
-        oh-my-pi = import ./packages/oh-my-pi.nix { inherit inputs system; };
-        pi-harness = import ./packages/pi-harness.nix { inherit inputs system; };
-      });
+      packages = forAllSystems (
+        system:
+        import ./packages {
+          inherit inputs system;
+        }
+      );
     };
 }
