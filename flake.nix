@@ -2,17 +2,20 @@
   description = "Nix software packages that I used in my systems.";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
 
     omp = {
-      url = "github:can1357/oh-my-pi/v19.6.1";
+      url = "github:can1357/oh-my-pi";
       inputs = {
-        # nixpkgs.follows = "nixpkgs";
+        nixpkgs.follows = "nixpkgs";
       };
     };
 
     pi = {
-      url = "github:earendil-works/pi/stable";
+      url = "github:earendil-works/pi";
+      inputs = {
+        nixpkgs.follows = "nixpkgs";
+      };
     };
   };
 
