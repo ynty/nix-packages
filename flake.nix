@@ -29,9 +29,11 @@
       forAllSystems = inputs.nixpkgs.lib.genAttrs systems;
     in
     {
-      packages = forAllSystems (system: {
-        oh-my-pi = import ./packages/oh-my-pi.nix { inherit inputs system; };
-        pi-harness = import ./packages/pi-harness.nix { inherit inputs system; };
-      });
+      packages = forAllSystems (
+        system:
+        import ./packages {
+          inherit inputs system;
+        }
+      );
     };
 }
