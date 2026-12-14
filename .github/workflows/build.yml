@@ -45,6 +45,7 @@ jobs:
         exclude:
           - package: oh-my-pi
             platform: *aarch64-linux
+          - platform: *aarch64-darwin
 
     steps:
       - uses: actions/checkout@v7
